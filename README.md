@@ -6,19 +6,26 @@
   <a href="https://github.com/ovo-pwp?tab=repositories">全部仓库</a>
 </p>
 
-我用 Python 和 SQL 分析数据，用 Vue 和 Java 把想法做成应用。我喜欢从一个具体的问题开始，再把答案做成可以自己动手验证的看板。
+我用 Python 和 SQL 分析数据，用 Vue 和 Java 做应用。这里整理了五个可以直接体验的项目。
 
 ## 精选项目
 
-| 项目与源码 | 可以探索什么 | 体验 | 自动检查 |
-| --- | --- | :---: | :---: |
-| [电商订单量预测](https://github.com/ovo-pwp/sales-forecasting) | 预测年末订单，线性回归和去年同月法哪个更准？ | [看板](https://ovo-pwp.github.io/sales-forecasting/) | [![电商订单量预测检查状态](https://github.com/ovo-pwp/sales-forecasting/actions/workflows/verify.yml/badge.svg?branch=mian)](https://github.com/ovo-pwp/sales-forecasting/actions/workflows/verify.yml) |
-| [共享单车骑行分析](https://github.com/ovo-pwp/bike-share-analysis) | 一天里的骑行高峰集中在哪几个小时？ | [看板](https://ovo-pwp.github.io/bike-share-analysis/) | [![共享单车骑行分析检查状态](https://github.com/ovo-pwp/bike-share-analysis/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/bike-share-analysis/actions/workflows/verify.yml) |
-| [心屿 · MindHarbor](https://github.com/ovo-pwp/mindharbor) | 在月历里种一朵心情花，给未来的自己写一封信。 | [体验](https://yuan2026.cc.cd/) | [![心屿 · MindHarbor检查状态](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml) |
-| [电商客户价值分层](https://github.com/ovo-pwp/ecommerce-analytics) | 哪些客户贡献了更高的消费金额？ | [看板](https://ovo-pwp.github.io/ecommerce-analytics/) | [![电商客户价值分层检查状态](https://github.com/ovo-pwp/ecommerce-analytics/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/ecommerce-analytics/actions/workflows/verify.yml) |
-| [双校区校园看板](https://github.com/ovo-pwp/campus-dashboard) | 换算成每千人后，两校区的报修排名会改变吗？ | [看板](https://ovo-pwp.github.io/campus-dashboard/) | [![双校区校园看板检查状态](https://github.com/ovo-pwp/campus-dashboard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/campus-dashboard/actions/workflows/verify.yml) |
+**[电商订单预测 ↗](https://ovo-pwp.github.io/sales-forecasting/)** &nbsp; [源码](https://github.com/ovo-pwp/sales-forecasting) &nbsp; [![电商订单量预测检查状态](https://github.com/ovo-pwp/sales-forecasting/actions/workflows/verify.yml/badge.svg?branch=mian)](https://github.com/ovo-pwp/sales-forecasting/actions/workflows/verify.yml)<br>
+用 60 个月的合成订单，比较线性回归和去年同月法在旺季的预测误差。
 
-四个数据项目使用模拟或估算样本。点项目名可以查看源码与复算方法，点「看板」可以直接操作。心屿由个人主机运行，偶尔可能离线。
+**[单车骑行分析 ↗](https://ovo-pwp.github.io/bike-share-analysis/)** &nbsp; [源码](https://github.com/ovo-pwp/bike-share-analysis) &nbsp; [![共享单车骑行分析检查状态](https://github.com/ovo-pwp/bike-share-analysis/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/bike-share-analysis/actions/workflows/verify.yml)<br>
+按小时拆分 10,268 次模拟骑行，看看工作日与周末的高峰差在哪儿。
+
+**[心屿花园版 ↗](https://yuan2026.cc.cd/)** &nbsp; [源码](https://github.com/ovo-pwp/mindharbor) &nbsp; [![心屿 · MindHarbor检查状态](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml)<br>
+把每天的心情种成一朵花。支持图文日记、自然声练习和咨询授权。
+
+**[电商客户分层 ↗](https://ovo-pwp.github.io/ecommerce-analytics/)** &nbsp; [源码](https://github.com/ovo-pwp/ecommerce-analytics) &nbsp; [![电商客户价值分层检查状态](https://github.com/ovo-pwp/ecommerce-analytics/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/ecommerce-analytics/actions/workflows/verify.yml)<br>
+用 RFM 划分 4,454 名模拟客户，比较五类客群的人数和金额贡献。
+
+**[双校区看板 ↗](https://ovo-pwp.github.io/campus-dashboard/)** &nbsp; [源码](https://github.com/ovo-pwp/campus-dashboard) &nbsp; [![双校区校园看板检查状态](https://github.com/ovo-pwp/campus-dashboard/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/campus-dashboard/actions/workflows/verify.yml)<br>
+在总量和每千人指标之间切换，看看两校区的宿舍报修排名为什么会反转。
+
+<sub>点项目名可直接体验，点状态徽章查看检查结果。心屿运行在个人主机上，主机休眠时可能暂时离线。</sub>
 
 ## 我常用的工具
 
@@ -27,4 +34,4 @@
 - **应用开发**　Vue 3、Three.js、Spring Boot、MySQL
 - **测试与交付**　pytest、JUnit、GitHub Actions、GitHub Pages
 
-欢迎通过对应项目的 Issues 留下问题，或从[作品集](https://ovo-pwp.github.io/#projects)继续浏览。
+欢迎通过项目的 Issues 留下问题，或从[作品集](https://ovo-pwp.github.io/#projects)继续浏览。
