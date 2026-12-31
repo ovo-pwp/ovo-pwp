@@ -1,8 +1,8 @@
-<a href="https://ovo-pwp.github.io/"><img src="assets/hello.jpg" width="100%" alt="你好，我是小白。数据分析、交互可视化与全栈开发"></a>
+<a href="https://0012.cc.cd/"><img src="assets/hello.jpg" width="100%" alt="你好，我是小白。数据分析、交互可视化与全栈开发"></a>
 
 <p align="center">
-  <a href="https://ovo-pwp.github.io/"><strong>打开我的作品集 ↗</strong></a>　·　
-  <a href="https://ovo-pwp.github.io/#skills">技术栈</a>　·　
+  <a href="https://0012.cc.cd/"><strong>打开我的作品集 ↗</strong></a>　·　
+  <a href="https://0012.cc.cd/#skills">技术栈</a>　·　
   <a href="https://github.com/ovo-pwp?tab=repositories">全部仓库</a>
 </p>
 
@@ -10,10 +10,10 @@
 
 ## 精选项目
 
-**[应收回款看板 ↗](https://ovo-pwp.github.io/demos/receivables.html)** &nbsp; [源码](https://github.com/ovo-pwp/cloud-dashboard) &nbsp; [![工作台检查状态](https://github.com/ovo-pwp/cloud-dashboard/actions/workflows/verify.yml/badge.svg?branch=master)](https://github.com/ovo-pwp/cloud-dashboard/actions/workflows/verify.yml)<br>
+**[应收回款看板 ↗](https://0012.cc.cd/demos/receivables.html)** &nbsp; [源码](https://github.com/ovo-pwp/cloud-dashboard) &nbsp; [![工作台检查状态](https://github.com/ovo-pwp/cloud-dashboard/actions/workflows/verify.yml/badge.svg?branch=master)](https://github.com/ovo-pwp/cloud-dashboard/actions/workflows/verify.yml)<br>
 用虚构数据演示如何按部门核对账龄，追溯单据和跟进记录。
 
-**[ACP Room ↗](https://ovo-pwp.github.io/demos/acp-room.html)** &nbsp; [源码](https://github.com/ovo-pwp/acp-room) &nbsp; [![ACP Room 检查状态](https://github.com/ovo-pwp/acp-room/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/acp-room/actions/workflows/tests.yml)<br>
+**[ACP Room ↗](https://0012.cc.cd/demos/acp-room.html)** &nbsp; [源码](https://github.com/ovo-pwp/acp-room) &nbsp; [![ACP Room 检查状态](https://github.com/ovo-pwp/acp-room/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/acp-room/actions/workflows/tests.yml)<br>
 用两组示例任务分步回放多代理的点名、并行回应与接力过程。
 
 **[心屿花园版 ↗](https://yuan2026.cc.cd/)** &nbsp; [源码](https://github.com/ovo-pwp/mindharbor) &nbsp; [![心屿 · MindHarbor检查状态](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/ovo-pwp/mindharbor/actions/workflows/build.yml)<br>
@@ -40,4 +40,4 @@
 - **应用开发**　Vue 3、Three.js、Spring Boot、FastAPI、PostgreSQL
 - **测试与交付**　pytest、JUnit、GitHub Actions、GitHub Pages
 
-欢迎通过项目的 Issues 留下问题，或从[作品集](https://ovo-pwp.github.io/#projects)继续浏览。
+欢迎通过项目的 Issues 留下问题，或从[作品集](https://0012.cc.cd/#projects)继续浏览。
